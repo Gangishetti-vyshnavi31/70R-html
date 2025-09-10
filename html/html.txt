@@ -1,0 +1,23 @@
+"charset" 
+-----------
+-> used to convert high level language to machine level language by using ascii value or binary
+
+-> "head tags" 
+-------------
+<h1> = 32pxl
+<h2> = 28pxl
+<h3> = 18pxl
+<h4> = 16pxl
+<h5> = 13pxl
+<h6> = 10pxl 
+
+-> "Block level Element"
+------------------------
+The element which occupies the total width of web page 
+   
+-> "Para tag"
+------------
+used for normal text 
+* paired tag 
+
+ 
